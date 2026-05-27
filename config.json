@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorcalidate",
+        "uuid": 7060905,
+        "checksum": "e395tf"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
